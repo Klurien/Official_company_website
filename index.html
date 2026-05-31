@@ -1,329 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" sizes="512x512" href="logo.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description"
-        content="NovaDen Enterprises — Advanced software products, business tools, and specialized tech solutions." />
     <title>NovaDen | Advanced Technology Solutions</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
-        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
-
 <body>
 
     <!-- NAVIGATION -->
     <nav class="navbar" id="navbar">
-        <div class="container nav-container">
+        <div class="nav-container">
             <a href="#home" class="nav-logo">
-                <img src="logo.png" alt="NovaDen Logo" />
+                <img src="logo.png" alt="NovaDen Logo" style="height: 24px; object-fit: contain; filter: brightness(0) invert(1); opacity: 0.9;" onerror="this.outerHTML='<span style=\'font-weight:700;font-size:20px;letter-spacing:1px;color:#fff;\'>N  NOVADEN</span>'" />
             </a>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <div class="nav-right" id="navRight">
-                <ul class="nav-links">
-                    <li><a href="#home" class="nav-link active">Home</a></li>
-                    <li><a href="#services" class="nav-link">Services</a></li>
-                    <li><a href="#products" class="nav-link">Products</a></li>
-                    <li><a href="#team" class="nav-link">Team</a></li>
-                    <li><a href="#stats" class="nav-link">About</a></li>
-                </ul>
-                <a href="#contact" class="nav-cta">Talk to an Expert</a>
+            <div class="nav-links">
+                <a href="#platform" class="nav-link">Platform</a>
+                <a href="#solutions" class="nav-link">Solutions</a>
+                <a href="#industries" class="nav-link">Industries</a>
+                <a href="#analytics" class="nav-link">Analytics</a>
+                <a href="#resources" class="nav-link">Resources</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <div class="nav-right">
+                <a href="#contact" class="nav-cta">Book a Demo</a>
+                <div class="user-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </div>
             </div>
         </div>
     </nav>
 
     <!-- HERO -->
     <section class="hero" id="home">
-        <div class="hero-bg">
-            <img src="hero-bg.png" alt="" class="hero-bg-img" />
-            <div class="hero-overlay"></div>
-        </div>
         <canvas id="particleCanvas"></canvas>
-        <div class="container">
-            <div class="hero-content" data-animate>
-                <h1 class="hero-title">
-                    Engineering the<br />
-                    <span class="typing-wrapper"><span id="typingText"></span><span class="cursor">|</span></span>
-                </h1>
-                <p class="hero-sub"><strong>We are a software engineering and cybersecurity company focused on building intelligent platforms that solve real-world problems and turn innovative ideas into reality. We design and develop complete systems end-to-end, including backend architecture, APIs, AI-powered logic, secure infrastructure, and modern user interfaces, with a strong focus on scalability and automation. By combining innovation, security, and advanced technology, we help individuals and businesses transform concepts into powerful digital solutions.</strong></p>
-                <div class="hero-actions">
-                    <a href="#services" class="btn-primary">Our Expertise</a>
-                    <a href="#products" class="btn-secondary">View Case Studies</a>
-                </div>
+        <div class="hero-content" data-animate>
+            <h1 class="hero-title">
+                DECISION INTELLIGENCE FOR<br />INSTITUTIONAL COMPLEXITY.
+            </h1>
+            <p class="hero-sub">
+                Deploying sophisticated data analytics and AI to solve critical challenges, streamline operations, and drive impactful decisions at scale for global enterprises and governments.
+            </p>
+            <div class="hero-actions">
+                <a href="#platform" class="btn-primary">Request Platform Overview</a>
+                <a href="#solutions" class="btn-secondary">See Solutions</a>
             </div>
         </div>
     </section>
 
-    <!-- MARQUEE LOGOS -->
-   <section class="marquee-section">
-    <div class="marquee-track-wrapper">
-        <div class="marquee-track">
-
-            <i class="devicon-react-original colored tech-logo"></i>
-            <i class="devicon-nodejs-plain colored tech-logo"></i>
-            <i class="devicon-python-plain colored tech-logo"></i>
-            <i class="devicon-typescript-plain colored tech-logo"></i>
-            <i class="devicon-nextjs-original tech-logo"></i>
-            <i class="devicon-postgresql-plain colored tech-logo"></i>
-            <i class="devicon-docker-plain colored tech-logo"></i>
-            <i class="devicon-amazonwebservices-original colored tech-logo"></i>
-            <i class="devicon-flutter-plain colored tech-logo"></i>
-            <i class="devicon-kubernetes-plain colored tech-logo"></i>
-
-            <!-- Duplicate for seamless loop -->
-            <i class="devicon-react-original colored tech-logo"></i>
-            <i class="devicon-nodejs-plain colored tech-logo"></i>
-            <i class="devicon-python-plain colored tech-logo"></i>
-            <i class="devicon-typescript-plain colored tech-logo"></i>
-            <i class="devicon-nextjs-original tech-logo"></i>
-            <i class="devicon-postgresql-plain colored tech-logo"></i>
-            <i class="devicon-docker-plain colored tech-logo"></i>
-            <i class="devicon-amazonwebservices-original colored tech-logo"></i>
-            <i class="devicon-flutter-plain colored tech-logo"></i>
-            <i class="devicon-kubernetes-plain colored tech-logo"></i>
-
-        </div>
-    </div>
-</section>
-
-    <!-- SERVICES -->
-    <section class="services" id="services">
-        <div class="container">
-            <div class="section-header" data-animate>
-                <span class="section-tag">Capabilities</span>
-                <h2 class="section-title">Technical Expertise.</h2>
-                <p class="section-sub">End-to-end engineering for mission-critical software and digital infrastructure.
-                </p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card" data-animate>
-                    <span class="service-num">01</span>
-                    <h3>Custom Software</h3>
-                    <p>Complex enterprise systems designed for architectural integrity, performance, and long-term
-                        scalability.</p>
-                </div>
-                <div class="service-card" data-animate>
-                    <span class="service-num">02</span>
-                    <h3>Data Solutions</h3>
-                    <p>Advanced data visualization, processing pipelines, and analytical tools that drive decision
-                        intelligence.</p>
-                </div>
-                <div class="service-card" data-animate>
-                    <span class="service-num">03</span>
-                    <h3>Specialized Tools</h3>
-                    <p>Bespoke automation, internal dashboards, and utility software tailored to specialized business
-                        workflows.</p>
-                </div>
-                <div class="service-card" data-animate>
-                    <span class="service-num">04</span>
-                    <h3>Web Architectures</h3>
-                    <p>High-performance web applications and platforms built with modern, secure, and resilient
-                        technologies.</p>
-                </div>
-                <div class="service-card" data-animate>
-                    <span class="service-num">05</span>
-                    <h3>Mobile Engineering</h3>
-                    <p>Native and cross-platform mobile experiences crafted with precision for demanding user
-                        requirements.</p>
-                </div>
-                <div class="service-card" data-animate>
-                    <span class="service-num">06</span>
-                    <h3>Cloud & DevOps</h3>
-                    <p>Robust infrastructure management, CI/CD automation, and cloud-native strategies for 24/7
-                        reliability.</p>
-                </div>
-            </div>
+    <!-- PARTNERSHIPS BANNER -->
+    <section class="partners-banner">
+        <div class="partners-title">GOVERNMENT & ENTERPRISE PARTNERSHIPS</div>
+        <div class="partners-logos">
+            <span class="partner">NATO OTAN</span>
+            <span class="partner" style="font-family: serif; font-size: 20px;">U.S. Dept of Defense</span>
+            <span class="partner" style="font-weight: 800; font-family: serif;">J.P.Morgan</span>
+            <span class="partner">aws</span>
+            <span class="partner" style="font-size: 24px; font-weight: 800; letter-spacing: -2px;">IBM</span>
+            <span class="partner" style="font-weight: 500;">AstraZeneca</span>
         </div>
     </section>
 
-    <!-- PRODUCTS / PORTFOLIO -->
-    <section class="products" id="products">
-        <div class="container">
-            <div class="section-header" data-animate>
-                <span class="section-tag">Selected Work</span>
-                <h2 class="section-title">Case Studies.</h2>
-            </div>
-            <div class="products-grid">
-                <div class="product-card" data-animate>
-                    <div class="product-img-wrap" style="background: linear-gradient(135deg, #111, #1a1a1a);"></div>
-                    <div class="product-info">
-                        <h3>ShopFlow Enterprise</h3>
-                        <p>Architecting a global e-commerce engine with real-time analytics and inventory
-                            synchronization.</p>
-                    </div>
-                </div>
-                <div class="product-card" data-animate>
-                    <div class="product-img-wrap" style="background: linear-gradient(135deg, #1a1a1a, #111);"></div>
-                    <div class="product-info">
-                        <h3>MediConnect Hub</h3>
-                        <p>Developing a secure telemedicine architecture for cross-border healthcare delivery.</p>
-                    </div>
-                </div>
-                <div class="product-card" data-animate>
-                    <div class="product-img-wrap" style="background: linear-gradient(135deg, #050505, #111);"></div>
-                    <div class="product-info">
-                        <h3>TaskPulse Engine</h3>
-                        <p>Scaling a project management platform to handle massive team collaboration in real-time.</p>
-                    </div>
-                </div>
-                <div class="product-card" data-animate>
-                    <div class="product-img-wrap" style="background: linear-gradient(135deg, #111, #050505);"></div>
-                    <div class="product-info">
-                        <h3>FinEdge Analytics</h3>
-                        <p>Precise financial dashboarding for SMEs with predictive modeling and automated reporting.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- STATS -->
-    <section class="stats-section" id="stats">
-        <div class="container">
-            <div class="section-header" data-animate>
-                <span class="section-tag">Impact</span>
-                <h2 class="section-title">By the Numbers.</h2>
-            </div>
-            <div class="stats-grid">
-                <div class="stat-card" data-animate>
-                    <span class="stat-number" data-target="200">0</span>
-                    <span class="stat-label">Deployments</span>
-                </div>
-                <div class="stat-card" data-animate>
-                    <span class="stat-number" data-target="98">0</span>
-                    <span class="stat-label">Client Retention</span>
-                </div>
-                <div class="stat-card" data-animate>
-                    <span class="stat-number" data-target="30">0</span>
-                    <span class="stat-label">Engineers</span>
-                </div>
-                <div class="stat-card" data-animate>
-                    <span class="stat-number" data-target="5">0</span>
-                    <span class="stat-label">Years Operating</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- TEAM -->
-    <section class="team" id="team">
-        <div class="container">
-            <div class="section-header" data-animate>
-                <span class="section-tag">Minds Behind the Company</span>
-                <h2 class="section-title">The Engineering Team.</h2>
-                <p class="section-sub">A specialized collective of architects and developers committed to technical
-                    excellence.</p>
-            </div>
-            <div class="team-grid">
-                <div class="team-card" data-animate>
-                    <div class="team-avatar">JN</div>
-                    <div class="team-info">
-                        <h4>James Nova</h4>
-                        <span class="team-role">CEO & Co-Founder</span>
-                        <p>Product strategist and enterprise architect focused on systemic innovation.</p>
-                    </div>
-                </div>
-                <div class="team-card" data-animate>
-                    <div class="team-avatar">AM</div>
-                    <div class="team-info">
-                        <h4>Aisha Mwangi</h4>
-                        <span class="team-role">Chief Technology Officer</span>
-                        <p>Expert in distributed systems, high-frequency data, and cloud infrastructure.</p>
-                    </div>
-                </div>
-                <div class="team-card" data-animate>
-                    <div class="team-avatar">DK</div>
-                    <div class="team-info">
-                        <h4>David Kimani</h4>
-                        <span class="team-role">Head of Product Design</span>
-                        <p>Focusing on the intersection of human experience and complex data systems.</p>
-                    </div>
-                </div>
-                <div class="team-card" data-animate>
-                    <div class="team-avatar">SO</div>
-                    <div class="team-info">
-                        <h4>Sofia Okonkwo</h4>
-                        <span class="team-role">Head of Engineering</span>
-                        <p>Ensuring architectural integrity and performance across all product cycles.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- TESTIMONIALS -->
-    <section class="testimonials-section">
-        <div class="container">
-            <div class="testimonials-grid">
-                <div class="testimonial-card" data-animate>
-                    <p>"NovaDen delivers more than just code. They deliver architectural integrity and strategic
-                        clarity."</p>
-                    <div class="testimonial-author">
-                        <div class="author-name">Rachel Barnes</div>
-                        <div class="author-company">CEO, MarketHub Ltd</div>
-                    </div>
-                </div>
-                <div class="testimonial-card" data-animate>
-                    <p>"Their work on HealthLink has redefined what's possible in mobile patient care in remote
-                        regions."</p>
-                    <div class="testimonial-author">
-                        <div class="author-name">Kevin Osei</div>
-                        <div class="author-company">Founder, HealthLink</div>
-                    </div>
-                </div>
-                <div class="testimonial-card" data-animate>
-                    <p>"Partnering with their engineering team was the single best technical decision we've made."</p>
-                    <div class="testimonial-author">
-                        <div class="author-name">Tanya Morales</div>
-                        <div class="author-company">COO, FinEdge Solutions</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact-section" id="contact">
-        <div class="container">
-            <div class="contact-grid">
-                <div class="contact-left" data-animate>
-                    <span class="section-tag">Inquiry</span>
-                    <h2 class="section-title">Start a Conversation.</h2>
-                    <p class="section-sub">We are currently accepting new projects for Q3 2026. Reach out to our
-                        engineering team to discuss your requirements.</p>
-                    <a href="mailto:kluriendenova@gmail.com" class="email-link">kluriendenova@gmail.com</a>
-                </div>
-                <div class="contact-right" data-animate>
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" required placeholder="Your full name" />
+    <!-- SPLIT LAYOUT -->
+    <section class="split-layout">
+        <div class="layout-container">
+            
+            <!-- LEFT COLUMN -->
+            <div class="left-col" data-animate>
+                <h2 class="col-heading">High-trust design, analytical, and<br/>technology enterprise.</h2>
+                
+                <div class="micro-features">
+                    <div class="micro-feature">
+                        <div class="icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
                         </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" required placeholder="yourname@company.com" />
+                        <h4>Key-Trust Design</h4>
+                        <p>Deploying sophisticated data analytics and AI to solve critical challenges, streamline and governments.</p>
+                        <a href="#" class="more-link">More →</a>
+                    </div>
+                    <div class="micro-feature">
+                        <div class="icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
                         </div>
-                        <div class="form-group">
-                            <label for="message">Project Requirements</label>
-                            <textarea id="message" rows="4" required
-                                placeholder="Briefly describe your technical needs..."></textarea>
+                        <h4>Critical Solutions</h4>
+                        <p>Deploying sophisticated data analytics and AI to solve challenges, streamline and impactful decisions.</p>
+                        <a href="#" class="more-link">More →</a>
+                    </div>
+                    <div class="micro-feature">
+                        <div class="icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
                         </div>
-                        <button type="submit" class="btn-primary btn-full" id="submitBtn">Submit Brief</button>
-                        <div id="formSuccess" style="display:none; margin-top: 20px; font-weight: 700;">Submission
-                            received. We will contact you shortly.</div>
-                    </form>
+                        <h4>Reliability Analytics</h4>
+                        <p>Deploying sophisticated data analytics and AI to solve critical challenges, streamline environments.</p>
+                        <a href="#" class="more-link">More →</a>
+                    </div>
                 </div>
+
+                <div class="divider"></div>
+
+                <div class="lower-promo">
+                    <span class="section-tag" style="text-align: center; display: block; margin: 0 auto 16px;">HIGH-TRUST DESIGN</span>
+                    <h3 style="text-align: center; margin-bottom: 40px;">We are data need AI<br/>helps you resolve.</h3>
+                    
+                    <div class="promo-wireframe">
+                        <div class="wireframe-graphic"></div>
+                        <div class="wireframe-labels">
+                            <span style="float:left;">Primary</span>
+                            <span style="float:right;">Secondary</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="right-col" data-animate>
+                
+                <!-- DATA INTEGRATION FLOW -->
+                <div class="flow-chart-section">
+                    <h5 class="chart-title">DATA INTEGRATION</h5>
+                    <div class="diagram-wrapper">
+                        <div class="diagram-col">
+                            <div class="diagram-node">Platform</div>
+                            <div class="diagram-node">Ops AI</div>
+                            <div class="diagram-node">Platform</div>
+                        </div>
+                        <div class="diagram-connector">
+                            <div class="line-horizontal"></div>
+                        </div>
+                        <div class="diagram-col main-col">
+                            <div class="diagram-node center-node">
+                                Data<br />Integration<br />Store
+                            </div>
+                        </div>
+                        <div class="diagram-connector reverse">
+                            <div class="line-horizontal"></div>
+                        </div>
+                        <div class="diagram-col">
+                            <div class="diagram-node">Data Integration</div>
+                            <div class="diagram-node">Storage</div>
+                            <div class="diagram-node">Unified</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INDUSTRIES -->
+                <div class="industries-section">
+                    <h5 class="chart-title" style="text-align: left; margin-bottom: 8px;">INDUSTRIES</h5>
+                    <p class="industries-sub">Structure independent design track-up on authenticated industries.</p>
+                    
+                    <div class="industries-grid">
+                        <div class="industry-card">
+                            <div class="ind-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
+                            <h4>Defense</h4>
+                            <p>Defense security and autonomous monitoring integrations.</p>
+                            <a href="#" class="more-link">Learn more →</a>
+                        </div>
+                        <div class="industry-card">
+                            <div class="ind-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg></div>
+                            <h4>Finance</h4>
+                            <p>Explore and known for general system and solutions analytics.</p>
+                            <a href="#" class="more-link">Learn more →</a>
+                        </div>
+                        <div class="industry-card">
+                            <div class="ind-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></div>
+                            <h4>Healthcare</h4>
+                            <p>Healthcare developers and medical ecosystems and healthcare.</p>
+                            <a href="#" class="more-link">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
@@ -332,41 +181,36 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-grid">
-                <div class="footer-brand">
-                    <img src="logo.png" alt="NovaDen Logo" />
-                    <p style="color: var(--text-muted); font-size: 13px; margin-top: 24px; line-height:1.7;">Advancing
-                        business through technical excellence and architectural integrity.</p>
+                <div class="footer-brand" style="margin-right: 40px;">
+                    <div style="font-weight: 700; font-size: 18px; color: #fff; margin-bottom: 16px;">N  NOVADEN</div>
+                    <p style="color: var(--text-muted); font-size: 13px; line-height:1.6;">Decision intelligence for institutional complexity.</p>
                 </div>
                 <div class="footer-col">
-                    <h5>Focus Areas</h5>
+                    <h5>Platform</h5>
                     <ul>
-                        <li><a href="#">Enterprise Software</a></li>
-                        <li><a href="#">Data Visualization</a></li>
-                        <li><a href="#">Technical Audits</a></li>
-                        <li><a href="#">Cloud Migration</a></li>
+                        <li><a href="#">Architecture</a></li>
+                        <li><a href="#">Data Connectors</a></li>
+                        <li><a href="#">Security Overlay</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h5>Company</h5>
                     <ul>
-                        <li><a href="#">About</a></li>
+                        <li><a href="#">About Us</a></li>
                         <li><a href="#">Careers</a></li>
-                        <li><a href="#">Case Studies</a></li>
-                        <li><a href="#team">Team</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h5>Office</h5>
-                    <p style="color: var(--text-muted); font-size: 13px; font-weight: 500;">Nairobi,
-                        Kenya<br />kluriendenova@gmail.com</p>
+                    <p style="color: var(--text-muted); font-size: 13px; font-weight: 400;">Nairobi, Kenya<br />kluriendenova@gmail.com</p>
                 </div>
             </div>
             <div class="footer-bottom">
                 <div>© 2026 NovaDen Enterprises. All rights reserved.</div>
                 <div style="display:flex; gap: 32px;">
                     <a href="#">Privacy Policy</a>
-                    <a href="#">Legal Disclosure</a>
+                    <a href="#">Terms of Service</a>
                 </div>
             </div>
         </div>
@@ -374,5 +218,4 @@
 
     <script src="script.js"></script>
 </body>
-
 </html>
