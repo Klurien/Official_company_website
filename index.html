@@ -15,9 +15,9 @@
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#home" class="nav-logo">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-right: 12px;">
-                    <path d="M4 4L12 20L20 4" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
-                    <path d="M4 20L12 4L20 20" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="logo-icon">
+                    <path d="M4 4L12 20L20 4" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M4 20L12 4L20 20" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
                 <span class="logo-text">NOVADEN</span>
             </a>
@@ -32,7 +32,7 @@
             <div class="nav-right">
                 <a href="#contact" class="nav-cta">Book a Demo</a>
                 <div class="user-icon">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
                 </div>
             </div>
         </div>
@@ -56,16 +56,16 @@
     </section>
 
     <!-- PARTNERSHIPS BANNER -->
-    <section class="partners-wrapper">
+    <section class="partners-wrapper" data-animate>
         <div class="partners-banner">
             <div class="partners-title">GOVERNMENT & ENTERPRISE PARTNERSHIPS</div>
             <div class="partners-logos">
-                <div class="partner-item"><div class="p-logo">⎈</div><div>NATO<br>OTAN</div></div>
-                <div class="partner-item"><div class="p-logo circle-seal"></div><div style="text-align: left; line-height:1.2;">Department of State</div></div>
-                <div class="partner-item" style="font-weight: 800; font-family: 'Times New Roman', serif; font-size: 22px;">J.P.Morgan</div>
-                <div class="partner-item" style="font-size:24px; font-weight:700;">aws</div>
-                <div class="partner-item" style="font-size:28px; font-weight:900; letter-spacing: -3px;">IBM</div>
-                <div class="partner-item AstraZeneca">AstraZeneca</div>
+                <div class="partner-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="margin-right:6px;"><circle cx="12" cy="12" r="10"></circle><path d="M12 2v20"></path><path d="M2 12h20"></path></svg> NATO OTAN</div>
+                <div class="partner-item" style="font-family: Georgia, serif; text-transform: capitalize;">Department of State</div>
+                <div class="partner-item" style="font-family: 'Times New Roman', serif; font-size: 15px;">J.P.Morgan</div>
+                <div class="partner-item" style="font-size: 18px; text-transform: lowercase;">aws</div>
+                <div class="partner-item" style="font-size: 20px; font-weight: 800; letter-spacing: -1px;">IBM</div>
+                <div class="partner-item" style="text-transform: none; letter-spacing: 0;">AstraZeneca</div>
             </div>
         </div>
     </section>
@@ -76,56 +76,62 @@
             
             <!-- LEFT COLUMN -->
             <div class="left-col" data-animate>
-                <h2 class="col-heading">High-trust design, annivenional, and<br/>technology enterprise.</h2>
+                <h2 class="col-heading">High-trust design, analytical, and technology enterprise.</h2>
                 
                 <div class="micro-features">
                     <div class="micro-feature">
                         <div class="icon-box">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"></circle><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(45 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-45 12 12)"></ellipse></svg>
                         </div>
-                        <h4>Key-Trrust Design</h4>
-                        <p>Deploying sophisticated data analytics and AI to solve critical challenges, streamline and governments.</p>
-                        <a href="#" class="more-link">More →</a>
+                        <div class="micro-feature-content">
+                            <h4>Key-Trust Design</h4>
+                            <p>Deploying sophisticated data analytics and AI to solve critical challenges, streamline architectures and governances.</p>
+                            <a href="#" class="more-link">More →</a>
+                        </div>
                     </div>
                     <div class="micro-feature">
                         <div class="icon-box">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="8.5" y="3" width="7" height="7"></rect><path d="M12 10v4"></path><path d="M12 14H6.5"></path><path d="M12 14h5.5"></path></svg>
                         </div>
-                        <h4>Critical Solutions</h4>
-                        <p>Deploying sophisticated data analytics and AI to solve critical challenges, streamline and impactful decisions.</p>
-                        <a href="#" class="more-link">More →</a>
+                        <div class="micro-feature-content">
+                            <h4>Critical Solutions</h4>
+                            <p>Deploying sophisticated data analytics and AI to solve critical challenges, streamline and drive impactful decisions.</p>
+                            <a href="#" class="more-link">More →</a>
+                        </div>
                     </div>
                     <div class="micro-feature">
                         <div class="icon-box">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="18" rx="2"></rect><path d="M7 3v18"></path><path d="M17 3v18"></path><path d="M2 9h20"></path><path d="M2 15h20"></path></svg>
                         </div>
-                        <h4>Romiatry Analytics</h4>
-                        <p>Dephysing sophisticated data analytics and AI to solve critical challenges, of her global suncomcents.</p>
-                        <a href="#" class="more-link">More →</a>
+                        <div class="micro-feature-content">
+                            <h4>Reliability Analytics</h4>
+                            <p>Deploying sophisticated data analytics and AI to solve critical challenges and empower global deployments.</p>
+                            <a href="#" class="more-link">More →</a>
+                        </div>
                     </div>
                 </div>
 
                 <div class="divider"></div>
 
                 <div class="lower-promo">
-                    <span class="section-tag">HIGH-TRUST DESIGN</span>
-                    <h3>We are dala need AI<br/>helps you resalte.</h3>
+                    <span class="section-tag">HIGH-TRUST SECURITY</span>
+                    <h3>Rigorous compliance for<br/>mission-critical operations.</h3>
                     
                     <div class="promo-wireframe">
-                        <svg class="wireframe-sphere" viewBox="0 0 300 150" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="0.5">
-                            <path d="M 0 150 Q 150 0 300 150" />
-                            <path d="M 40 150 Q 150 30 260 150" />
-                            <path d="M 80 150 Q 150 60 220 150" />
-                            <path d="M 110 150 Q 150 90 190 150" />
-                            <path d="M 150 150 Q 150 50 150 0" />
-                            <path d="M 150 150 Q 120 50 110 10" />
-                            <path d="M 150 150 Q 180 50 190 10" />
-                            <path d="M 150 150 Q 80 80 40 40" />
-                            <path d="M 150 150 Q 220 80 260 40" />
+                        <svg class="wireframe-sphere" viewBox="0 0 200 100" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="0.5">
+                            <path d="M 0 100 Q 100 0 200 100" />
+                            <path d="M 20 100 Q 100 20 180 100" />
+                            <path d="M 40 100 Q 100 40 160 100" />
+                            <path d="M 60 100 Q 100 60 140 100" />
+                            <path d="M 100 100 Q 100 50 100 0" />
+                            <path d="M 100 100 Q 80 50 60 20" />
+                            <path d="M 100 100 Q 120 50 140 20" />
+                            <path d="M 100 100 Q 50 50 20 50" />
+                            <path d="M 100 100 Q 150 50 180 50" />
                         </svg>
                         <div class="wireframe-labels">
-                            <span>Primary</span>
-                            <span>Secondary</span>
+                            <span>Primary Validation</span>
+                            <span>Secondary Node</span>
                         </div>
                     </div>
                 </div>
@@ -136,76 +142,65 @@
                 
                 <!-- DATA INTEGRATION FLOW -->
                 <div class="flow-chart-section">
-                    <h5 class="chart-title">DATA INTEGRATION</h5>
+                    <span class="chart-title">DATA INTEGRATION PIPELINE</span>
+                    
+                    <!-- CSS Native Diagram -->
                     <div class="diagram-wrapper">
-                        <!-- Left Group -->
+                        <!-- Left Group Nodes -->
                         <div class="diagram-col">
-                            <div class="diagram-node">Platform</div>
-                            <div class="diagram-node">Uss AI</div>
-                            <div class="diagram-node">Platform</div>
+                            <div class="diagram-node">Platform Engine</div>
+                            <div class="diagram-node">Uss AI Metrics</div>
+                            <div class="diagram-node">Event Streams</div>
                         </div>
                         
-                        <!-- Left Connectors -->
-                        <div class="diagram-connector">
-                            <svg viewBox="0 0 50 120" fill="none" stroke="#334155" stroke-width="1.5">
-                                <path d="M0,20 L25,20 L25,60 L45,60" />
-                                <path d="M40,55 L45,60 L40,65" />
-                                <path d="M0,60 L45,60" />
-                                <path d="M40,55 L45,60 L40,65" />
-                                <path d="M0,100 L25,100 L25,60 L45,60" />
-                            </svg>
+                        <!-- Left Connector (Bracket Right facing) -->
+                        <div class="bracket-wrapper">
+                            <div class="bracket-left"></div>
                         </div>
                         
                         <!-- Center Node -->
-                        <div class="diagram-col main-col">
+                        <div class="diagram-col">
                             <div class="diagram-node center-node">
                                 Data<br />Integration<br />Store
                             </div>
                         </div>
                         
-                        <!-- Right Connectors -->
-                        <div class="diagram-connector">
-                            <svg viewBox="0 0 50 120" fill="none" stroke="#334155" stroke-width="1.5">
-                                <path d="M0,60 L25,60 L25,20 L45,20" />
-                                <path d="M40,15 L45,20 L40,25" />
-                                <path d="M0,60 L45,60" />
-                                <path d="M40,55 L45,60 L40,65" />
-                                <path d="M0,60 L25,60 L25,100 L45,100" />
-                                <path d="M40,95 L45,100 L40,105" />
-                            </svg>
+                        <!-- Right Connector (Bracket Left facing) -->
+                        <div class="bracket-wrapper">
+                            <div class="bracket-right"></div>
                         </div>
                         
-                        <!-- Right Group -->
+                        <!-- Right Group Nodes -->
                         <div class="diagram-col">
-                            <div class="diagram-node">Data Integration</div>
-                            <div class="diagram-node">Storage</div>
-                            <div class="diagram-node">Unding</div>
+                            <div class="diagram-node">Integration Sync</div>
+                            <div class="diagram-node">Secure Storage</div>
+                            <div class="diagram-node">Unified Routing</div>
                         </div>
                     </div>
                 </div>
 
                 <!-- INDUSTRIES -->
                 <div class="industries-section">
-                    <h5 class="chart-title">INDUSTRIES</h5>
-                    <p class="industries-sub">Sorveture indastarten design track up onauthenticated industries.</p>
+                    <span class="chart-title">CORE INDUSTRIES</span>
+                    <p class="industries-sub">Independent design architecture authenticated for global industries.</p>
                     
                     <div class="industries-grid">
                         <div class="industry-card">
                             <div class="ind-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
                             <h4>Defense</h4>
-                            <p>Defense selectority and automotional monitoring concealsions.</p>
+                            <p>Defense security and autonomous monitoring and intelligence.</p>
                             <a href="#" class="more-link">Learn more →</a>
                         </div>
                         <div class="industry-card">
                             <div class="ind-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></div>
                             <h4>Finance</h4>
-                            <p>Explore and known for general system and solutions analytics.</p>
+                            <p>Explore and manage general system metrics and analytics.</p>
                             <a href="#" class="more-link">Learn more →</a>
                         </div>
                         <div class="industry-card">
                             <div class="ind-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
                             <h4>Healthcare</h4>
-                            <p>Healthcare developers and medical exporters and healthcare.</p>
+                            <p>Healthcare deployment strategies and medical integrations.</p>
                             <a href="#" class="more-link">Learn more →</a>
                         </div>
                     </div>
@@ -217,24 +212,26 @@
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <div style="font-weight: 700; font-size: 18px; color: #fff; margin-bottom: 16px; display:flex; align-items:center;">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="margin-right: 8px;"><path d="M4 4L12 20L20 4" stroke="#fff" stroke-width="2"/><path d="M4 20L12 4L20 20" stroke="#fff" stroke-width="2"/></svg>
-                        NOVADEN
-                    </div>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div style="font-weight: 700; font-size: 16px; color: #fff; margin-bottom: 16px; display:flex; align-items:center;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="margin-right: 8px;"><path d="M4 4L12 20L20 4" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M4 20L12 4L20 20" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+                    NOVADEN
                 </div>
-                <div class="footer-col">
-                    <ul><li><a href="#">Platform</a></li><li><a href="#">Solutions</a></li><li><a href="#">Industries</a></li></ul>
-                </div>
-                <div class="footer-col">
-                    <ul><li><a href="#">Analytics</a></li><li><a href="#">Resources</a></li><li><a href="#">About</a></li></ul>
-                </div>
+                <p style="color: var(--text-muted); font-size: 12px; line-height: 1.6; max-width: 250px;">Decision intelligence for institutional complexity.</p>
             </div>
-            <div class="footer-bottom">
-                <div>© 2026 NovaDen Enterprises. All rights reserved.</div>
+            <div class="footer-col">
+                <h4 style="color:#fff; font-size:11px; margin-bottom:12px; letter-spacing:0.5px; text-transform:uppercase;">Product</h4>
+                <ul><li><a href="#">Platform Architecture</a></li><li><a href="#">Solutions</a></li><li><a href="#">Industries</a></li></ul>
             </div>
+            <div class="footer-col">
+                <h4 style="color:#fff; font-size:11px; margin-bottom:12px; letter-spacing:0.5px; text-transform:uppercase;">Company</h4>
+                <ul><li><a href="#">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Contact</a></li></ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>© 2026 NovaDen Enterprises. All rights reserved.</div>
+            <div style="display:flex; gap: 20px;"><a href="#" style="color:var(--text-muted);text-decoration:none;">Privacy</a> <a href="#" style="color:var(--text-muted);text-decoration:none;">Terms</a></div>
         </div>
     </footer>
 
